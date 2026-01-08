@@ -1,0 +1,2 @@
+# No se instalan en Vercel automáticamente, pero es buena práctica
+# Vercel detecta y usa este archivo si existe
